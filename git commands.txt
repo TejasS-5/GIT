@@ -21,3 +21,10 @@ git init
    84  ls -ltr
    85  git status
    86  git restore test.py
+
+   git remote add origin https://github.com/TejasS-5/GIT.git
+   94  git push origin master
+   95  git remote -v
+   96  git remote set-url origin https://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@github.com/TejasS-5/GIT.git
+   97  git remote -v
+   98  git push origin 
