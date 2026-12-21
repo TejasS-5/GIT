@@ -1,0 +1,23 @@
+git init
+   65  ls -a
+   66  git status
+   67  ls 
+   68  git add .
+   69  git status
+   70  git rm --cached
+   71  git rm --cached .
+   72  git rm --cached test.py
+   73  git status
+   74  git add .
+   75  git status
+   76  git commit -m "Added test.py in tacked"
+   77  git config --global user.email "sontakketejas5@gmail.com"
+   78  git config --global user.name "TejasS-5"
+   79  git commit -m "added test.py in tracked"
+   80  git status
+   81  rm test.py
+   82  ls
+   83  ls -l
+   84  ls -ltr
+   85  git status
+   86  git restore test.py
