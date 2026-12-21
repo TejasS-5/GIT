@@ -22,4 +22,9 @@ git init
    85  git status
    86  git restore test.py
 
-   this is some new changes
+   git remote add origin /url
+   94  git push origin master
+   95  git remote -v
+   96  git remote set-url origin /url
+   97  git remote -v
+   98  git push origin 
