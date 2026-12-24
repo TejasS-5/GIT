@@ -27,4 +27,6 @@ git init
    95  git remote -v
    96  git remote set-url origin /url
    97  git remote -v
-   98  git push origin 
+   98  git push origin master 
+   99  git pull origin master
+   100 git status
